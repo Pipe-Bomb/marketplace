@@ -72,6 +72,15 @@
 			"authorUrl": "https://github.com/Pipe-Bomb",
 			"url": "https://github.com/Pipe-Bomb/image-resize-plugin",
 			"repository": "https://github.com/Pipe-Bomb/image-resize-plugin"
+		},
+		{
+			"id": "sublimate",
+			"name": "Sublimate",
+			"description": "Provides utility functions for other plugins to search for tracks throughout your library and ephemeral sources.",
+			"authorName": "Pipe Bomb",
+			"authorUrl": "https://github.com/Pipe-Bomb",
+			"url": "https://github.com/Pipe-Bomb/sublimate-plugin",
+			"repository": "https://github.com/Pipe-Bomb/sublimate-plugin"
 		}
 	]
 }
